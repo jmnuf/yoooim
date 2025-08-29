@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/bun": "^1.1.13"
+  },
+  "dependencies": {
+    "canvas": "^2.11.2"
+  }
+}
